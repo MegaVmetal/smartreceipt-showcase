@@ -26,6 +26,8 @@ ProjectBGReceipt/
 │           ├── Dashboard.tsx    # Personal finances & Recharts
 │           ├── EditReceiptModal.tsx # Proportional restaurant split & Tip inputs
 │           ├── ShoppingList.tsx # Family shared list & market price comparison
+│           ├── Profile.tsx      # User settings & Bottom Menu customization controls
+│           ├── ChangelogModal.tsx # Version history & Feature highlight modals
 │           ├── PrivacyPage.tsx  # GDPR Compliance template
 │           └── TermsPage.tsx    # General Terms of Service
 │

@@ -16,7 +16,7 @@
 
 **SmartReceipt** is a next-generation high-end fintech SaaS ecosystem designed for the Bulgarian market, consisting of two decoupled client applications, a unified containerized Express backend, and a native terminal automation utility.
 
-1. **SmartReceipt BG (B2C Client)**: A progressive web application (PWA) built for individuals and families to scan paper receipts, track monthly household budgets, perform price comparisons across major chains, split complex restaurant bills, and consult an empathetic AI Financial Mentor.
+1. **SmartReceipt BG (B2C Client)**: A progressive web application (PWA) built for individuals and families to scan paper receipts, track monthly household budgets, perform price comparisons across major chains, split complex restaurant bills, consult an empathetic AI Financial Mentor, customize their bottom navigation menu layout, and integrate their personal AI assistants via Model Context Protocol (MCP).
 2. **SmartReceipt Biz (B2B SaaS Portal)**: A standalone business portal (`smartreceipt-biz`) engineered with a high-end Gold-Obsidian styling system, providing real-time warehouse inventory ledgers, scanned invoice archives, VAT recovery analysis (20%, 9%, 0% rates), and direct localized CSV accounting exports.
 3. **SmartReceipt Watcher (Phase 4 Automation CLI)**: A native, zero-dependency Node.js background daemon that recursively watches local folders, parses documents via simulated AI OCR, prints color-coded terminal summaries, and records transaction logs.
 
@@ -144,6 +144,13 @@ The codebase enforces immutable principles to guarantee security, accuracy, and 
 ### C. Sibling CLI Watcher Daemon
 - **Zero-Dependency implementation**: Built purely with native Node.js libraries (`fs`, `path`, `http`).
 - **Ansi reports**: Watches `./dropzone` recursively. When an invoice is dropped, it prints a colored terminal dashboard, displays terminal progress bars, prints detailed ASCII receipt tables, and writes JSON metadata logs.
+
+### D. Customizable Bottom Navigation & Dynamic Reordering (v1.3.0)
+- **Dynamic Layout Composition**: Users can reorder or toggle menu items in their Profile settings to prevent viewport layout squeeze on narrow mobile viewports.
+- **Dual-Storage Persistence**: Instantly falls back to local storage and syncs changes directly with the Firestore user profile document.
+
+### E. Model Context Protocol (MCP) Integration (v1.2.1)
+- **Secure Token Handshake**: Generates a secure persistent token (`mcp_...`) allowing local AI agents (Cursor, Claude Desktop, or Gemini) to securely query expenses or upload parsed receipt items via standardized JSON-RPC schemas.
 
 ---
 
