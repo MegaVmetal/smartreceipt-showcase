@@ -152,6 +152,11 @@ The codebase enforces immutable principles to guarantee security, accuracy, and 
 ### E. Model Context Protocol (MCP) Integration (v1.2.1)
 - **Secure Token Handshake**: Generates a secure persistent token (`mcp_...`) allowing local AI agents (Cursor, Claude Desktop, or Gemini) to securely query expenses or upload parsed receipt items via standardized JSON-RPC schemas.
 
+### F. Smart Notification Hub & Planned Expenses Reminders (v1.3.6)
+- **Family Shopping Warnings**: Real-time family shopping list subscription to warn users of uncompleted items on dashboard load, preventing redundant trips and conflicts.
+- **Due Month Calculations**: Scans configured periodic expenses (vehicle inspections, property taxes, insurances, vehicle services) due next month and displays warnings.
+- **Price Verification Integration**: Dynamically formats localized Google Search queries to allow users to verify current service prices in Bulgaria with one click.
+
 ---
 
 ## 📞 Strategic Handover & Contact
