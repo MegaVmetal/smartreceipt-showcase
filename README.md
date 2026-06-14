@@ -157,6 +157,10 @@ The codebase enforces immutable principles to guarantee security, accuracy, and 
 - **Due Month Calculations**: Scans configured periodic expenses (vehicle inspections, property taxes, insurances, vehicle services) due next month and displays warnings.
 - **Price Verification Integration**: Dynamically formats localized Google Search queries to allow users to verify current service prices in Bulgaria with one click.
 
+### G. Price Inconsistency Resolution & Gemini Prompt Hardening (v1.3.7)
+- **OCR Prompt Hardening**: Upgraded Vertex AI prompt templates for receipt scans and manual entries to strictly distinguish unit prices from total line item prices. This guarantees that multi-quantity items (e.g. "3 x 3.50") calculate the correct total (10.50 €) and resolve rounding discrepancies.
+- **Express Rate Limiter and State Restorations**: Resolved type safety mismatches in the background server rate limiters, and restored missing React state declarations within the category normalization dashboards.
+
 ---
 
 ## 📞 Strategic Handover & Contact
