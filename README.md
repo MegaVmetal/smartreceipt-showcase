@@ -161,6 +161,11 @@ The codebase enforces immutable principles to guarantee security, accuracy, and 
 - **OCR Prompt Hardening**: Upgraded Vertex AI prompt templates for receipt scans and manual entries to strictly distinguish unit prices from total line item prices. This guarantees that multi-quantity items (e.g. "3 x 3.50") calculate the correct total (10.50 €) and resolve rounding discrepancies.
 - **Express Rate Limiter and State Restorations**: Resolved type safety mismatches in the background server rate limiters, and restored missing React state declarations within the category normalization dashboards.
 
+### H. Configurable Stock Tracker & Smart Alerts (v1.3.8)
+- **Configurable Stock/Inventory Tracker**: Integrated a Stock Tracker card in the shopping list displaying current stock levels for frequently consumed family items (e.g. cigarettes, milk).
+- **Auto-Incrementing from Receipts**: Scans items inside uploaded or manually entered receipts to automatically find matches and increment stock levels when purchased.
+- **Smart Notification Hub Alerts**: Warns users on the dashboard when stock levels fall below configured thresholds, with a one-click button to quickly add the item back to the shopping list.
+
 ---
 
 ## 📞 Strategic Handover & Contact
